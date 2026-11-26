@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell, Line, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
+import { Area, AreaChart, Bar, BarChart, CartesianGrid, Line, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { Building2, CheckCircle2, ChevronDown, Download, FileText, Image as ImageIcon, LayoutDashboard, Search, TrendingUp, Users } from 'lucide-react'
 import './App.css'
 import { calculateGeographyPerformance, calculateMetrics, generateReviewSummary, monthMovement } from './analytics'
